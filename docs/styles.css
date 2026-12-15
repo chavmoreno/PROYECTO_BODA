@@ -297,3 +297,42 @@ i, em { font-style: italic; }
   #detalles.screen, #rsvp.screen { padding: 72px 0; }
 }
 .footer-inner { padding-top: 36px; padding-bottom: 36px; }
+
+/* ===== Computadora =====
+   Composición propia: letra más contenida, secciones que miden lo que su contenido
+   y portada a dos partes (texto a la izquierda, foto a la derecha sin acercarse de más). */
+@media (min-width: 961px) {
+  .container { max-width: 1080px; }
+  .screen, #detalles.screen, #rsvp.screen { min-height: 0; padding: 96px 0; }
+  .section-head { margin-bottom: 56px; }
+  .titulo { font-size: 46px; }
+  .titulo-xl { font-size: 52px; }
+
+  .hero { --orilla: max(40px, calc((100vw - 1095px) / 2 + 40px)); --texto: 44%; display: grid; grid-template-columns: var(--texto) minmax(0, 1fr); grid-template-rows: 1fr 1fr; row-gap: 32px; max-height: 860px; min-height: min(100svh, 860px); }
+  .hero-img, .hero-velo { left: var(--texto); width: calc(100% - var(--texto)); }
+  .hero-img { object-position: 48% 42%; }
+  .hero-velo { background: rgba(30, 33, 26, .24); }
+  .hero-top, .hero-bottom { grid-column: 1; width: 100%; max-width: none; margin: 0; padding: 0 24px 0 var(--orilla); }
+  .hero-top { align-self: end; padding-top: 88px; text-align: left; }
+  .hero-title { font-size: 76px; line-height: 1; }
+  .hero-bottom { align-self: start; flex-direction: column; align-items: flex-start; justify-content: flex-start; padding-bottom: 40px; gap: 28px; }
+  .hero-fecha { font-size: 34px; }
+
+  .historia-frase { max-width: 760px; font-size: 36px; line-height: 1.25; }
+  .cifras { margin-top: 48px; max-width: 680px; }
+  .cifras div { padding: 22px 12px; }
+  .cifras dd { font-size: 44px; }
+  .firma { margin-top: 28px; font-size: 20px; }
+
+  .detalle { padding-top: 8px; }
+  .detalle-titulo { font-size: 34px; }
+  .hora { font-size: 46px; }
+  .evento-nombre { margin-top: 10px; font-size: 18px; }
+  .atuendo { padding: 36px 20px 28px; }
+  .atuendo .icono { width: 104px; height: 104px; }
+  .regalos .lead { margin-top: 20px; font-size: 16px; }
+  .tiendas { margin-top: 36px; max-width: 640px; }
+  .tienda { gap: 18px; padding: 30px 24px 26px; }
+  .tienda-num { font-size: 24px; }
+  .footer-names { font-size: 32px; }
+}
