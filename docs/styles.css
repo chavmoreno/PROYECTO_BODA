@@ -110,15 +110,10 @@ i, em { font-style: italic; }
 .hero-bottom > :nth-child(1) { animation-delay: .3s; }
 .hero-bottom > :nth-child(2) { animation-delay: .4s; }
 
-/* Historia: frase grande y cifras */
+/* Historia: frase grande */
 .historia { text-align: center; display: flex; flex-direction: column; align-items: center; }
 .historia-frase { margin-top: 28px; max-width: 980px; font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.9vw, 54px); line-height: 1.18; letter-spacing: -.02em; }
 .historia-frase em { color: var(--texto-terracota); }
-.cifras { margin-top: 64px; width: 100%; max-width: 820px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
-.cifras div { display: flex; flex-direction: column-reverse; gap: 6px; padding: 28px 12px; }
-.cifras div + div { border-left: 1px solid var(--linea); }
-.cifras dd { font-family: var(--serif); font-weight: 300; font-size: 64px; line-height: 1; }
-.cifras dt { font-size: 13px; color: var(--suave); letter-spacing: .04em; }
 .firma { margin-top: 36px; font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--suave); }
 
 /* Detalles: dos columnas con divisor */
@@ -216,10 +211,6 @@ i, em { font-style: italic; }
   .btn-row { width: 100%; flex-direction: column; }
   .btn-row .btn { width: 100%; }
   .regalos .btn-row { width: 100%; }
-  .cifras { margin-top: 44px; }
-  .cifras div { padding: 20px 6px; }
-  .cifras dd { font-size: 44px; }
-  .cifras dt { font-size: 12px; }
   .detalles { grid-template-columns: 1fr; }
   .detalle, .detalle + .detalle { padding: 32px 0; border-left: 0; }
   .detalle + .detalle { border-top: 1px solid var(--linea-verde); }
@@ -319,9 +310,6 @@ i, em { font-style: italic; }
   .hero-fecha { font-size: 34px; }
 
   .historia-frase { max-width: 760px; font-size: 36px; line-height: 1.25; }
-  .cifras { margin-top: 48px; max-width: 680px; }
-  .cifras div { padding: 22px 12px; }
-  .cifras dd { font-size: 44px; }
   .firma { margin-top: 28px; font-size: 20px; }
 
   .detalle { padding-top: 8px; }
