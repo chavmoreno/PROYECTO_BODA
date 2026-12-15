@@ -5,6 +5,8 @@ docs/            ← LA PÁGINA WEB (lo que se publica). Se llama "docs" porque 
   index.html       textos y secciones
   styles.css       colores y estilos
   app.js           lógica de la confirmación
+  fecha.js         cuenta regresiva y menú del calendario
+  boda-ana-y-salvador.ics  evento para Apple, Outlook y otros calendarios
   config.js        aquí va la URL del Google Sheets
   img/             fotos de la página
 google-sheets/

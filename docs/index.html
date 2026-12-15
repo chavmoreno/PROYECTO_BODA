@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=18">
+<link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
 
@@ -39,8 +39,22 @@
   </div>
   <div class="hero-bottom container">
     <div class="hero-info">
-      <p class="hero-fecha">06 <span>·</span> 11 <span>·</span> 2027</p>
-      <p class="hero-lugar">Sábado · Jardín Quinta Real, Cuernavaca</p>
+      <!-- Cuenta regresiva: para cambiar la hora, edita data-fecha (hora de Cuernavaca, -06:00) -->
+      <div class="cuenta" id="cuenta" data-fecha="2027-11-06T13:00:00-06:00" role="timer" aria-label="Cuenta regresiva para la boda" hidden>
+        <p><span class="cuenta-num" data-u="dias"></span><span class="cuenta-u">días</span></p>
+        <p><span class="cuenta-num" data-u="horas"></span><span class="cuenta-u">horas</span></p>
+        <p><span class="cuenta-num" data-u="min"></span><span class="cuenta-u">min</span></p>
+        <p><span class="cuenta-num" data-u="seg"></span><span class="cuenta-u">seg</span></p>
+      </div>
+      <p class="hero-fecha">Sábado 6 de noviembre de 2027</p>
+      <p class="hero-lugar">Jardín Quinta Real, Cuernavaca</p>
+      <details class="calendario" id="calendario">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 2.8v4M16 2.8v4M12 12.6v5M9.5 15.1h5"/></svg>Agregar al calendario</summary>
+        <div class="calendario-opciones">
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda%20de%20Ana%20%26%20Salvador&amp;dates=20271106%2F20271107&amp;location=Jard%C3%ADn%20Quinta%20Real%2C%20Cuernavaca%2C%20Morelos&amp;details=Horarios%2C%20ubicaci%C3%B3n%20y%20detalles%3A%20https%3A%2F%2Fchavmoreno.github.io%2FPROYECTO_BODA%2F" target="_blank" rel="noopener">Google Calendar</a>
+          <a href="boda-ana-y-salvador.ics">Apple, Outlook u otro</a>
+        </div>
+      </details>
     </div>
     <div class="btn-row">
       <a href="#rsvp" class="btn btn-solid">Confirmar asistencia</a>
@@ -124,9 +138,8 @@
     <div class="vestimenta-text">
       <p class="eyebrow">Código de vestimenta</p>
       <h2 class="titulo">Formal de verano</h2>
-      <p>Nos encantaría verte en tonos cítricos y azules empolvados. Te pedimos reservar el blanco y el marfil para la novia.</p>
-      <p class="nota"><strong>Calzado:</strong> la ceremonia será en suelo de jardín y la fiesta sobre cemento; tómalo en cuenta al elegir tus zapatos.</p>
-      <p class="nota"><strong>Clima:</strong> en noviembre, Cuernavaca tiene días cálidos, de unos 25 °C, y noches frescas, de 10 a 14 °C. Trae algo para cubrirte en la noche.</p>
+      <p>Nos encantaría verte en tonos cítricos y azules empolvados. Te pedimos reservar el blanco y el marfil para la novia, y el traje azul marino para el novio.</p>
+      <p class="nota">Te recomendamos evitar tacón de aguja, ya que, aunque la fiesta será sobre piso, la ceremonia será en pasto. También trae una chamarra ligera por si refresca durante la noche.</p>
       <!-- Pinterest: cuando tengas el enlace, pégalo en href y quita los signos de comentario.
       <a class="btn btn-light btn-pinterest" href="PEGA_AQUI_EL_ENLACE" target="_blank" rel="noopener">Ver inspiración en Pinterest</a>
       -->
@@ -204,8 +217,10 @@
 
 <footer class="footer tono-crema">
   <div class="container footer-inner">
-    <p class="footer-names">Ana <i>&amp;</i> Salvador</p>
-    <p class="eyebrow muted">06 · 11 · 2027 — Jardín Quinta Real, Cuernavaca</p>
+    <div>
+      <p class="footer-names">Ana <i>&amp;</i> Salvador</p>
+      <p class="footer-fecha">Sábado 6 de noviembre de 2027 · Jardín Quinta Real, Cuernavaca</p>
+    </div>
   </div>
 </footer>
 
@@ -228,5 +243,6 @@
 
 <script src="config.js?v=4"></script>
 <script src="app.js?v=4"></script>
+<script src="fecha.js?v=1"></script>
 </body>
 </html>

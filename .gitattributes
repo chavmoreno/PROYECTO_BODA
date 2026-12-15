@@ -1,0 +1,2 @@
+# Los calendarios exigen saltos de línea CRLF: que Git no los cambie.
+*.ics -text

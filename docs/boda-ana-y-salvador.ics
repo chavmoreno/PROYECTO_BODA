@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ana y Salvador//Boda//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boda-ana-salvador-20271106@chavmoreno.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Boda de Ana & Salvador
+LOCATION:Jardín Quinta Real\, Cuernavaca\, Morelos
+DESCRIPTION:Horarios\, ubicación y detalles en la página de la boda.
+URL:https://chavmoreno.github.io/PROYECTO_BODA/
+END:VEVENT
+END:VCALENDAR
