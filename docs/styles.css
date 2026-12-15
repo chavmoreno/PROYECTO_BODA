@@ -347,3 +347,9 @@ i, em { font-style: italic; }
 .estrellas svg { width: 15px; height: 15px; fill: var(--salvia); }
 .hoteles-nota { font-size: 14px; }
 .hoteles .link { flex: none; margin-top: 0; align-self: center; }
+.airbnb-logo { width: 112px; height: auto; margin-top: 12px; }
+
+/* Historia y confirmación ya no llevan etiqueta arriba */
+.historia-frase { margin-top: 0; }
+.rsvp-nota { opacity: 1; }
+.rsvp-nota strong { font-weight: 700; }
