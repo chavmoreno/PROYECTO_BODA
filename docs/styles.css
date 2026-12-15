@@ -345,3 +345,4 @@ i, em { font-style: italic; }
 /* Vestimenta: notas de calzado y clima */
 .vestimenta-text .nota { font-size: 15px; }
 .nota strong { font-weight: 700; }
+.rsvp-aviso { margin-top: 16px; font-size: 15px; opacity: .85; }
