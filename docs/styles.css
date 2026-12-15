@@ -336,3 +336,14 @@ i, em { font-style: italic; }
   .tienda-num { font-size: 24px; }
   .footer-names { font-size: 32px; }
 }
+
+/* Hospedaje: lista de hoteles */
+.hoteles { list-style: none; margin: 4px 0 8px; padding: 0; border-top: 1px solid var(--linea-verde); }
+.hoteles li { display: flex; align-items: center; justify-content: space-between; gap: 8px 20px; padding: 12px 0; border-bottom: 1px solid var(--linea-verde); }
+.hotel-nombre { margin: 0; font-size: 17px; line-height: 1.35; font-weight: 500; }
+.hotel-dato { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; margin-top: 2px; font-size: 14px; line-height: 1.5; }
+.hotel-dato > span:last-child { opacity: .85; }
+.estrellas { display: inline-flex; gap: 2px; }
+.estrellas svg { width: 15px; height: 15px; fill: var(--salvia); }
+.hoteles-nota { font-size: 14px; }
+.hoteles .link { flex: none; margin-top: 0; align-self: center; }
