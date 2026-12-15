@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
 
@@ -39,13 +39,6 @@
   </div>
   <div class="hero-bottom container">
     <div class="hero-info">
-      <!-- Cuenta regresiva: para cambiar la hora, edita data-fecha (hora de Cuernavaca, -06:00) -->
-      <div class="cuenta" id="cuenta" data-fecha="2027-11-06T13:00:00-06:00" role="timer" aria-label="Cuenta regresiva para la boda" hidden>
-        <p><span class="cuenta-num" data-u="dias"></span><span class="cuenta-u">días</span></p>
-        <p><span class="cuenta-num" data-u="horas"></span><span class="cuenta-u">horas</span></p>
-        <p><span class="cuenta-num" data-u="min"></span><span class="cuenta-u">min</span></p>
-        <p><span class="cuenta-num" data-u="seg"></span><span class="cuenta-u">seg</span></p>
-      </div>
       <p class="hero-fecha">Sábado 6 de noviembre de 2027</p>
       <p class="hero-lugar">Jardín Quinta Real, Cuernavaca</p>
       <details class="calendario" id="calendario">
@@ -67,6 +60,13 @@
 <section id="historia" class="screen tono-crema">
   <div class="container historia">
     <h2 class="sr-only">Nuestra historia</h2>
+    <!-- Cuenta regresiva: para cambiar la hora, edita data-fecha (hora de Cuernavaca, -06:00) -->
+    <div class="cuenta" id="cuenta" data-fecha="2027-11-06T13:00:00-06:00" role="timer" aria-label="Cuenta regresiva para la boda" hidden>
+      <p><span class="cuenta-num" data-u="dias"></span><span class="cuenta-u">días</span></p>
+      <p><span class="cuenta-num" data-u="horas"></span><span class="cuenta-u">horas</span></p>
+      <p><span class="cuenta-num" data-u="min"></span><span class="cuenta-u">min</span></p>
+      <p><span class="cuenta-num" data-u="seg"></span><span class="cuenta-u">seg</span></p>
+    </div>
     <p class="historia-frase">Después de <em>5 años</em> de ser novios y <em>9</em> de conocernos, decidimos dar el siguiente paso y queremos que seas parte.</p>
     <p class="firma">— Ana &amp; Salvador</p>
   </div>
