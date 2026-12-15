@@ -353,3 +353,7 @@ i, em { font-style: italic; }
 .historia-frase { margin-top: 0; }
 .rsvp-nota { opacity: 1; }
 .rsvp-nota strong { font-weight: 700; }
+
+/* Vestimenta: notas de calzado y clima */
+.vestimenta-text .nota { font-size: 15px; }
+.nota strong { font-weight: 700; }

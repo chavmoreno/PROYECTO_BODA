@@ -68,4 +68,4 @@ Con `config.js` vacío, la página funciona en **modo demo** con el código `DEM
 
 ## Pendientes del diseño
 
-Textos entre corchetes en `docs/index.html`: la nota de vestimenta y el enlace de Pinterest.
+Falta el enlace de Pinterest (el botón está comentado en `docs/index.html`, sección Vestimenta).
