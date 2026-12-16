@@ -6,6 +6,7 @@ docs/            ← LA PÁGINA WEB (lo que se publica). Se llama "docs" porque 
   styles.css       colores y estilos
   app.js           lógica de la confirmación
   fecha.js         cuenta regresiva y menú del calendario
+  scroll.js        efectos al bajar (portada y letras que se escriben)
   boda-ana-y-salvador.ics  evento para Apple, Outlook y otros calendarios
   config.js        aquí va la URL del Google Sheets
   img/             fotos de la página
@@ -67,7 +68,3 @@ Página: **https://chavmoreno.github.io/PROYECTO_BODA/**
 ## Probar en tu computadora
 
 Con `config.js` vacío, la página funciona en **modo demo** con el código `DEMO123` (no guarda nada). Con la URL real, las pruebas **sí** escriben en el Sheets.
-
-## Pendientes del diseño
-
-Falta el enlace de Pinterest (el botón está comentado en `docs/index.html`, sección Vestimenta).

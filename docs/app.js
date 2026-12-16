@@ -14,6 +14,7 @@
 
   // Estado: código buscado y la respuesta de cada integrante.
   var actual = null;
+  var desdeEnlace = false;
 
   // ---- API ----
   function buscar(codigo) {
@@ -116,7 +117,9 @@
         pintarInvitados(datos);
         mostrarError(errorInvitados, '');
         mostrarPaso('invitados');
-        grupoNombre.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // Desde el enlace se muestra la sección desde su título; al escribir el código, la lista.
+        document.getElementById(desdeEnlace ? 'rsvp' : 'form-invitados').scrollIntoView({ behavior: 'smooth', block: desdeEnlace ? 'start' : 'center' });
+        desdeEnlace = false;
       })
       .catch(function () { mostrarError(errorCodigo, 'No pudimos conectar. Revisa tu internet e inténtalo de nuevo.'); })
       .then(function () { cargando(formCodigo, false); });
@@ -165,6 +168,7 @@
   // Permite enlaces tipo ...#rsvp?codigo=FAMOLO321 o ?codigo=FAMOLO321
   var m = (location.search + location.hash).match(/codigo=([A-Za-z0-9]+)/);
   if (m) {
+    desdeEnlace = true;
     inputCodigo.value = m[1].toUpperCase();
     formCodigo.requestSubmit ? formCodigo.requestSubmit() : formCodigo.dispatchEvent(new Event('submit'));
   }
